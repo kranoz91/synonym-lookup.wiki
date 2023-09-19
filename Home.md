@@ -6,4 +6,4 @@ With elevated permissions, you can also access these capabilities:
 
 ## Context diagram
 
-![SynonymLookup drawio](https://github.com/kranoz91/synonym-lookup/assets/62760254/caf6a1f8-94c6-4ea5-b144-27dd026fe62b)
+![SynonymLookup drawio (1)](https://github.com/kranoz91/synonym-lookup/assets/62760254/dc72e934-d03c-4167-8272-7b235b619660)
